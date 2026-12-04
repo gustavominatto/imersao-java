@@ -1,0 +1,10 @@
+package Dia03;
+
+public class Exercicio05{
+    public static void main (String[]args){
+        System.out.println("*");
+        System.out.println("**");
+        System.out.println("***");
+        System.out.println("****");
+    }
+}
