@@ -1,13 +1,52 @@
 package Dia15;
 
+import javax.swing.*;
+import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.Comparator;
 import java.util.List;
 import java.util.ArrayList;
 
 public class ServiceClientes {
 
-    private final List<Cliente> clientes = new ArrayList<>();
+    private final List<Cliente> clientes = new ArrayList<>() ;
     private int proximoId = 1;
+
+    Path caminho = Path.of("cliente.txt");
+
+    public void salvarClientes () throws IOException {
+        List<String> linhas = new ArrayList<>();
+        for (Cliente cliente : clientes){
+      String linha =  cliente.getId()+";"+cliente.getNome()+";"+cliente.getEmail()+";"+cliente.getTelefone()+";"+cliente.getCidade()+";"+cliente.isAtivo();
+      linhas.add(linha);
+        }
+        Files.write(caminho, linhas);
+    }
+
+    public void carregarClientes ()throws IOException{
+        if (!Files.exists(caminho)){
+            return;
+        }
+        List<String>linhas = Files.readAllLines(caminho);
+        for (String linha : linhas){
+            String [] dados = linha.split(";");
+            int id = Integer.parseInt(dados[0]);
+           String nome = dados[1];
+           String email = dados[2];
+           String telefone = dados[3];
+           String cidade = dados [4];
+           boolean ativo = Boolean.parseBoolean(dados [5]);
+
+           Cliente cliente = new Cliente (id,nome,email,telefone,cidade);
+            cliente.setAtivo(ativo);
+           clientes.add(cliente);
+            if (id >= proximoId) {
+proximoId = id+1;
+}
+        }
+    }
 
     private int indiceDe(int id) {
         for (int i = 0; i < clientes.size(); i++) {
