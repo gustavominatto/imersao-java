@@ -1,17 +1,18 @@
 package Extras;
 
-public class AreaCirc {
+public class ProdutoDesconto {
 
-    String nomeProduto;
     double valorProduto;
     static double desconto = 0.25;
 
-    AreaCirc(double valorProdutoInicial){
+    ProdutoDesconto(double valorProdutoInicial){
         valorProduto = valorProdutoInicial;
     }
 
-    double area(){
-        return desconto*valorProduto -(valorProduto)  ;
+    double DescontoProduto(){
+        return valorProduto - (valorProduto*desconto);
+
+     }
     }
 
-}
+
