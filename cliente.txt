@@ -1,2 +1,3 @@
 1;Gustavo Minatto;gustavom@gmail.com;47991916161;blumenau-sc;false
 2;joao;joa@gmail.com;47881812121;gaspar;true
+3;Gustavo;gustavo@;47912121212;blumenau;true
