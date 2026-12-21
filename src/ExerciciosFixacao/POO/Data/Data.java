@@ -1,4 +1,4 @@
-package POO.POO;
+package ExerciciosFixacao.POO;
 
 public class Data {
 

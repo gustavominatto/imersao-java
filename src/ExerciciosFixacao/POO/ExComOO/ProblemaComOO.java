@@ -1,4 +1,4 @@
-package POO.POO;
+package ExerciciosFixacao.POO;
 
 import java.util.Scanner;
 //medidas do triângulo Usand Orientação objetos, Problema igual o do ProblemaSemOO
