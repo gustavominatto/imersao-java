@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO.Vetores;
+package ExerciciosFixacao.POO.Vetores.Pensionato;
 
 import java.util.Scanner;
 
@@ -6,34 +6,31 @@ public class Pensionato {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        int n;
+
+        PensionatoEntidades [] vetor = new PensionatoEntidades[10];
+
         System.out.println("quantas pessoas vao se hospedar :");
-        n = scanner.nextInt();
+        int n = scanner.nextInt();
 
-        String [] nomes = new String[10];
-        String [] email = new String[10];
-        int [] quarto = new int [10];
+        for (int i=1; i<=n; i++ ) {
+            System.out.println();
+            System.out.println("Aluguel #" + i + ":");
+            System.out.println("nome :");
+            scanner.nextLine();
+            String nome = scanner.nextLine();
+            System.out.println("email :");
+            String email = scanner.next();
+            System.out.println("numero do quarto :");
+           int quartoNumero = scanner.nextInt();
 
-        for (int i=0; i<n; i++ ) {
-                System.out.println("Pessoa " + (i + 1));
-                System.out.println("nome :");
-                String nome = scanner.next();
-                System.out.println("email :");
-                String emailHospede = scanner.next();
-                System.out.println("numero do quarto :");
-                quarto[i] = scanner.nextInt();
-
-            if (nomes[quarto[i]] == null) {
-                nomes [quarto[i]] = nome;
-                email[quarto[i]] = emailHospede;
-            }
+           vetor[quartoNumero] = new PensionatoEntidades(nome,email);
         }
+        System.out.println();
+        System.out.println("Quartos ocupados");
 
         for (int i=0; i<10; i++ ) {
-        if (nomes[i] != null){
-            System.out.println(i +": "+nomes[i] +", "+ email[i]);
-
-            }
+            if (vetor[i] != null)
+                System.out.println(i+": "+vetor[i]);
 
         }
             scanner.close();

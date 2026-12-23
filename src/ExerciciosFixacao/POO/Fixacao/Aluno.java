@@ -1,4 +1,4 @@
-package POO.POO.ExerciciosFixacao;
+package ExerciciosFixacao.POO.Fixacao;
 
 public class Aluno {
 

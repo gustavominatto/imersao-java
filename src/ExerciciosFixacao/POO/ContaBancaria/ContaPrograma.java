@@ -1,4 +1,4 @@
-package POO.POO.ExercicioContaBancaria;
+package ExerciciosFixacao.POO.ContaBancaria;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.Veiculo;
 
 public class Veiculo {
     String marca;

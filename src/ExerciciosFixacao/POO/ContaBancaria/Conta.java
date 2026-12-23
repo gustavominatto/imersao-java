@@ -1,4 +1,4 @@
-package POO.POO.ExercicioContaBancaria;
+package ExerciciosFixacao.POO.ContaBancaria;
 
 public class Conta {
     private int numeroConta;

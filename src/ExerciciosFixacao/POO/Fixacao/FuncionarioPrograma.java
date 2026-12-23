@@ -1,4 +1,4 @@
-package POO.POO.ExerciciosFixacao;
+package ExerciciosFixacao.POO.Fixacao;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.ProdutoDesconto;
 
 public class ProdutoDesconto {
 

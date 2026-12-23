@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.Jantar;
 
 public class Jantar {
     public static void main(String[] args) {

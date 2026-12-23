@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.Pilha;
 
 import java.util.ArrayDeque;
 import java.util.Deque;

@@ -1,4 +1,4 @@
-package ExerciciosFixacao.Arrays;
+package ExerciciosFixacao.POO.Arrays;
 
 import java.util.Scanner;
 

@@ -1,6 +1,4 @@
-package ExerciciosFixacao.POO;
-
-import ExerciciosFixacao.POO.Data.Data;
+package ExerciciosFixacao.POO.Data;
 
 public class ValorVsReferencia {
     public static void main(String[] args) {

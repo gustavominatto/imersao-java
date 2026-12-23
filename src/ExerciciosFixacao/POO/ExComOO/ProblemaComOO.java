@@ -1,4 +1,6 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.ExComOO;
+
+import ExerciciosFixacao.POO.Triangulo.Triangulo;
 
 import java.util.Scanner;
 //medidas do triângulo Usand Orientação objetos, Problema igual o do ProblemaSemOO

@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.Mapa;
 
 import java.util.HashMap;
 import java.util.Map;

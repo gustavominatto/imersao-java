@@ -1,4 +1,4 @@
-package ExerciciosFixacao.POO;
+package ExerciciosFixacao.POO.Veiculo;
 
 public class VeiculoTeste {
     public static void main(String[] args) {
